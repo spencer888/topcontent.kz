@@ -1,0 +1,88 @@
+# topcontent.kz — Client Context
+
+## Quick Reference
+- **Google Ads ID:** 550-682-7862
+- **Business:** Video production studio, Almaty
+- **Services:** Ads, IG series, YouTube, films, reality shows, image videos
+- **Landing:** topcontent.kz (score 7.5/10)
+- **Budget:** $100/week → Google $50, Meta $30, TikTok $20
+- **Platforms:** Google, Meta, TikTok (Yandex/VK excluded)
+
+## Slash Commands
+- `/ads` — Google Ads analysis, negatives, bid adjustments
+- `/report` — Pull Windsor.ai data, generate performance report
+- `/seo` — Landing page optimization tasks
+- `/meta` — Meta Ads campaign setup and management
+- `/tiktok` — TikTok Ads campaign setup
+
+## Current State (as of 20.03.2026)
+
+### Google Ads — OPTIMIZED
+- **Negative keywords:** 40+ across 4 lists (General Waste, Software & Tools, Competitors, Irrelevant Services)
+- **Geo:** Almaty (primary), Astana at -50% bid adjustment
+- **Devices:** Desktop full, Mobile -25%, Tablet -100%
+- **Schedule:** Mon-Fri 9-17 full, 17-19 at -40%, weekends off
+- **Match type:** All keywords on Phrase match (was Broad)
+- **Structure:** 3 ad groups (Videoprodakshn, Reklamnye roliki, Videosyomka na zakaz), old "Gruppa obyavleniy 1" paused
+- **RSA:** Cleaned — removed YouTube/film headlines, added relevant ones
+
+### Baseline Metrics (Feb 16 – Mar 16)
+- Spend: $339/mo | Clicks: 121 | Impressions: 2,343
+- Conversions: 3 | CPA: $113 | CPC: $2.88 | CTR: 5.55%
+- Junk traffic: ~46% (~$157/mo wasted)
+
+### Projected After Optimization
+- Junk traffic: ~5-10%
+- Conversions: 5-7/mo
+- CPA: $49-68
+- Monthly savings: ~$190
+
+### Converting Search Terms (protect these)
+- "professionalnaya videosyomka" — CPA $9.22
+- "prodakshn" — CPA $3.47
+- via keyword "video prodakshn" — best performer
+
+## Negative Keyword Lists (Phrase Match)
+
+### General Waste
+generatsiya video, sozdat video, delat video, how to make, edit video, stock free, besplatno, skachat, onlain, kurs, obuchenie, vakansiya, zarplata, ai video, neiroset, ugc, product placement, product ads, generate video, smm, green screen
+
+### Software & Tools
+motionelements, renderforest, kinescope, runway, generator, videomaker, d id creative reality studio, pixel meta
+
+### Competitors
+zhan prodakshn, myd production, tasqyn, sen production, monolith asia, future agency, jas agency, studio cubic, smmrails, we create agency, the best digital solutions, rts decaux, sykshy, first media group, vostok media
+
+### Irrelevant Services
+targetolog, naruzhnaya reklama, didzhital agentstvo, media agentstvo
+
+## Landing Page Issues (fix for better conversion)
+- No testimonials/reviews
+- No client logos
+- No case studies with metrics
+- No pricing (even ranges)
+- No About Team section
+- No process description
+- Abstract messaging
+
+## Meta Ads Strategy (TODO)
+- Campaign 1: Showreel Video Views ($15/w) — ThruPlay, IG Reels+Stories, Almaty 25-55
+- Campaign 2: Retarget Traffic ($15/w) — 50%+ video viewers → site
+
+## TikTok Ads Strategy (TODO)
+- BTS content Reach ($20/w) — 15-30s behind scenes, KZ 22-45
+
+## Funnel
+TikTok/Meta (awareness) → showreel → Google Search (phrase match) → lead on site
+Meta retarget → warm audience → site → lead
+
+## Files
+- Knowledge base: Google Drive (topcontent_knowledge_base.docx)
+- Windsor.ai: connected, account 550-682-7862
+- Reports: ~/projects/topcontent/reports/
+
+## Changelog
+- 18.03.2026: Negatives 40+, Astana -50%, Devices, Schedule, RSA cleanup
+- 19.03.2026: + negatives (d id creative, green screen)
+- 20.03.2026: + negatives (5), Broad→Phrase, 3 ad groups, old paused
+- 23.03.2026: SCHEDULED — first review post-optimization
